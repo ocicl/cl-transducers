@@ -4,7 +4,7 @@ Ergonomic, efficient data processing
 
 |---------+----------------------------------------------------|
 | source  | git:https://github.com/fosskers/cl-transducers.git |
-| commit  | a9aebdb                                            |
+| commit  | ac7608e                                            |
 | systems | transducers                                        |
 |---------+----------------------------------------------------|
   
